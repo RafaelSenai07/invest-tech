@@ -1,0 +1,148 @@
+/* ===== CORES (MUDA AQUI SE QUISER USAR AS DA SUA LOGO) ===== */
+:root {
+    --cor-primaria: #0a2540;
+    --cor-secundaria: #6c63ff;
+    --cor-fundo: #f4f7fb;
+    --cor-card: #ffffff;
+    --cor-texto: #1f2937;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+    color: white;
+    padding-bottom: 40px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+/* ===== LOGO ===== */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.logo-area img {
+    width: 150px;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.2));
+}
+
+/* ===== MENU ===== */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* ===== HERO ===== */
+.hero {
+    text-align: center;
+    margin-top: 30px;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+}
+
+.hero p {
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: var(--cor-card);
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 900px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== DESTAQUE ===== */
+.destaque {
+    border-left: 6px solid var(--cor-secundaria);
+}
+
+/* ===== TITULOS ===== */
+h2 {
+    margin-bottom: 10px;
+    color: var(--cor-primaria);
+}
+
+/* ===== LISTA ===== */
+ul li {
+    margin: 10px 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 40px;
+    background: var(--cor-primaria);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
+/* ===== RESPONSIVO (CELULAR) ===== */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .logo-area img {
+        width: 60px;
+    }
+}
